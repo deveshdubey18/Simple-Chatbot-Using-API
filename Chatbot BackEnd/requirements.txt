@@ -1,0 +1,10 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+sqlalchemy==2.0.30
+pymysql==1.1.0
+cryptography==42.0.7
+python-dotenv==1.0.1
+google-generativeai==0.7.2
+pydantic>=2.9.0
+
+\\ to run virtual enviroment =>  venv\Scripts\activate
